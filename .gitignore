@@ -1,0 +1,11 @@
+# Secrets — adapters store the auth env var name, never the real key
+.env
+.env.*
+
+# Generated video outputs (large binaries)
+outputs/
+
+# OS/editor cruft
+.DS_Store
+__pycache__/
+*.pyc
